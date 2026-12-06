@@ -1,0 +1,34 @@
+/* Waitlist form: sends the email to your Google Sheet through the Apps Script web app. */
+(function () {
+  var form = document.getElementById('waitlist-form');
+  if (!form) return;
+  var status = document.getElementById('waitlist-status');
+  var btn = form.querySelector('button[type="submit"]');
+  function say(msg) { if (status) status.textContent = msg; }
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var email = (form.elements.email.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { say('Please enter a valid email address.'); form.elements.email.focus(); return; }
+    if (form.elements.website && form.elements.website.value) { say('Thanks, you are on the list.'); return; } // spam trap
+    var url = window.SAFEBAND_WAITLIST_URL;
+    if (!url) { say('Sign-up is not switched on yet. Please try again soon.'); try { console.error('[SafeBand] SAFEBAND_WAITLIST_URL is empty in site-config.js'); } catch (e) {} return; }
+    btn.disabled = true; say('Sending...');
+    var body = new URLSearchParams({ email: email, source: location.href, page: document.title });
+    fetch(url, { method: 'POST', body: body, redirect: 'follow' })
+      .then(function (r) { return r.text(); })
+      .then(function (txt) {
+        txt = String(txt || '').trim();
+        if (txt === 'ok' || txt === 'duplicate') { say('Thanks! You are on the SafeBand waitlist.'); form.reset(); }
+        else if (txt === 'invalid') { say('Please enter a valid email address.'); }
+        else { say('Sorry, we could not save that just now. Please try again later.'); try { console.error('[SafeBand] Unexpected reply from the waitlist script:', txt.slice(0, 120)); } catch (e) {} }
+      })
+      .catch(function (err) {
+        say('Sorry, we could not save that just now. Please try again later.');
+        try { console.error('[SafeBand] Could not reach the waitlist script. Check that Who has access is set to Anyone.', err); } catch (e) {}
+      })
+      .then(function () { btn.disabled = false; });
+  });
+})();
+/* SafeBand site settings. Edit this one file; you do not need to touch index.html.
+   WAITLIST_URL: the "Web app URL" from the Google Apps Script deployment. */
+window.SAFEBAND_WAITLIST_URL = "https://script.google.com/macros/s/AKfycbxa0JdDvhcsS2_Nczdf5bH3ye5DG327j3QU7R5O7WInTK_lp7UbY5mrthkDYzarRHo8OQ/exec";
