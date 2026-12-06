@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeBand Lite: Personal Safety Band with SOS & Side Camera</title>
+<meta name="description" content="SafeBand Lite is a discreet safety wristband with a hidden side camera and one-touch SOS that photographs, shares your location and alerts people you trust.">
+<meta name="theme-color" content="#0B6E70">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://tyreze-rix.github.io/safebandwebsite/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SafeBand">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:title" content="SafeBand Lite: Personal Safety Band with SOS & Side Camera">
+<meta property="og:description" content="SafeBand Lite is a discreet safety wristband with a hidden side camera and one-touch SOS that photographs, shares your location and alerts people you trust.">
+<meta property="og:url" content="https://tyreze-rix.github.io/safebandwebsite/">
+<meta property="og:image" content="https://tyreze-rix.github.io/safebandwebsite/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SafeBand Lite black wristband with side camera, SOS button and status light">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SafeBand Lite: Personal Safety Band with SOS & Side Camera">
+<meta name="twitter:description" content="SafeBand Lite is a discreet safety wristband with a hidden side camera and one-touch SOS that photographs, shares your location and alerts people you trust.">
+<meta name="twitter:image" content="https://tyreze-rix.github.io/safebandwebsite/og-image.jpg">
+<!-- Google Search Console: paste your verification tag here after you add the site, e.g. <meta name="google-site-verification" content="xxxx"> -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://tyreze-rix.github.io/safebandwebsite/#org",
+   "name": "SafeBand",
+   "legalName": "SafeBand Technologies (Pty) Ltd",
+   "url": "https://tyreze-rix.github.io/safebandwebsite/",
+   "logo": "https://tyreze-rix.github.io/safebandwebsite/favicon.svg",
+   "areaServed": "ZA",
+   "slogan": "One Press. One Picture. Someone Knows."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tyreze-rix.github.io/safebandwebsite/#site",
+   "url": "https://tyreze-rix.github.io/safebandwebsite/",
+   "name": "SafeBand",
+   "publisher": {
+    "@id": "https://tyreze-rix.github.io/safebandwebsite/#org"
+   },
+   "inLanguage": "en-ZA"
+  },
+  {
+   "@type": "Product",
+   "name": "SafeBand Lite",
+   "description": "SafeBand Lite is a discreet safety wristband with a hidden side camera and one-touch SOS that photographs, shares your location and alerts people you trust.",
+   "image": "https://tyreze-rix.github.io/safebandwebsite/og-image.jpg",
+   "brand": {
+    "@type": "Brand",
+    "name": "SafeBand"
+   },
+   "category": "Personal safety wearable"
+  }
+ ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("inter-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("inter-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("inter-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("inter-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("space-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("space-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("space-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0}
+a{color:#0B6E70;text-decoration:none}
+a:hover{color:#074547}
+h1,h2,h3,p{margin:0}
+</style>
+
+</head>
+<body>
+<div style="width:100%;background:#F3F7F8;color:#1B242C;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.5">
+
+
+<header style="background:#FFFFFF;border-bottom:1px solid #D8E2E6">
+<div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px">
+<a href="#top" style="display:flex;align-items:center;gap:12px;color:#1B242C">
+<span style="width:44px;height:44px;border-radius:13px;background:linear-gradient(160deg,#14A6AA,#0B6E70);display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+</span>
+<span style="display:flex;flex-direction:column;line-height:1.1">
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:.04em">SAFEBAND</span>
+<span style="font-size:10.5px;letter-spacing:.14em;color:#55636D;font-weight:600">PROTECT WHAT MATTERS MOST</span>
+</span>
+</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:4px 8px;font-weight:600;font-size:15px">
+<a href="#features" style="padding:10px 12px;color:#1B242C">Features</a>
+<a href="#how" style="padding:10px 12px;color:#1B242C">How it works</a>
+<a href="#app" style="padding:10px 12px;color:#1B242C">App</a>
+<a href="#range" style="padding:10px 12px;color:#1B242C">Range</a>
+<a href="#waitlist" style="padding:10px 12px;color:#1B242C">Contact</a>
+</nav>
+<a href="#waitlist" style="background:#0B6E70;color:#FFFFFF;font-weight:700;padding:12px 22px;border-radius:12px;min-height:20px">Join the waitlist</a>
+</div>
+</header>
+
+<main id="top">
+
+
+<section style="max-width:1200px;margin:0 auto;padding:64px 24px 56px;display:flex;flex-wrap:wrap;align-items:center;gap:40px">
+<div id="features" style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1;letter-spacing:-.01em">SAFEBAND <span style="color:#0B6E70">LITE</span></h1>
+<p style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(1.25rem,2.4vw,1.65rem);line-height:1.25">One Press. One Picture. Someone Knows.</p>
+<p style="font-size:18px;color:#3B4953;max-width:520px">A discreet safety band with a hidden side camera and one-touch SOS. It captures evidence, shares your location, and alerts the people who can help, instantly.</p>
+
+<div style="display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:6px">
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#0B6E70;flex:none;margin-top:2px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg></span><div><b>Side-facing camera</b><div style="font-size:14px;color:#55636D">Captures what's in front of you, discreetly</div></div></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#0B6E70;flex:none;margin-top:2px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3.5"></circle></svg></span><div><b>SOS button</b><div style="font-size:14px;color:#55636D">Press for 2 seconds to send an alert</div></div></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#0B6E70;flex:none;margin-top:2px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><div><b>Live location</b><div style="font-size:14px;color:#55636D">Shares where you are with trusted contacts</div></div></div>
+</div>
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#0B6E70;flex:none;margin-top:2px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.3 6 10.8a6 6 0 0 1-12 0C6 9 12 2.7 12 2.7z"></path></svg></span><div><b>Water resistant</b><div style="font-size:14px;color:#55636D">Built for everyday use</div></div></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#0B6E70;flex:none;margin-top:2px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="7" width="18" height="10" rx="2"></rect><line x1="23" y1="11" x2="23" y2="13"></line><line x1="5" y1="10" x2="5" y2="14"></line><line x1="9" y1="10" x2="9" y2="14"></line></svg></span><div><b>Long battery life</b><div style="font-size:14px;color:#55636D">Up to 5 days</div></div></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#0B6E70;flex:none;margin-top:2px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg></span><div><b>Lightweight</b><div style="font-size:14px;color:#55636D">Under 30 g, comfortable all day</div></div></div>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+<a href="#waitlist" style="background:#0B6E70;color:#FFFFFF;font-weight:700;padding:15px 28px;border-radius:12px">Join the waitlist</a>
+<a href="#how" style="background:#FFFFFF;color:#1B242C;font-weight:700;padding:13px 26px;border-radius:12px;border:2px solid #D8E2E6">See how it works</a>
+</div>
+</div>
+
+<div style="flex:1 1 400px;min-width:0;background:#DDF1F1;border-radius:28px;padding:32px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px">
+<img width="960" height="960" fetchpriority="high" src="band.jpg" alt="The SafeBand Lite wristband in black, showing the side camera, SOS button and blue status light" width="300" style="width:300px;max-width:100%;height:auto;display:block;mix-blend-mode:multiply;border-radius:16px">
+<div style="flex:1 1 190px;display:flex;flex-direction:column;gap:20px">
+<div><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#095A5C">SIDE CAMERA</div><div style="font-size:15px;color:#1B242C">8MP, 120° wide angle. Discreet and hidden.</div></div>
+<div><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#095A5C">SOS BUTTON</div><div style="font-size:15px;color:#1B242C">Press and hold for 2 seconds.</div></div>
+<div><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#095A5C">LED STATUS LIGHT</div>
+<div style="font-size:15px;color:#1B242C;display:flex;flex-direction:column;gap:3px;margin-top:2px">
+<span style="display:flex;align-items:center;gap:8px"><i style="width:10px;height:10px;border-radius:50%;background:#2F6FE0;display:block"></i>Blue: connected</span>
+<span style="display:flex;align-items:center;gap:8px"><i style="width:10px;height:10px;border-radius:50%;background:#D8362F;display:block"></i>Red: sending alert</span>
+<span style="display:flex;align-items:center;gap:8px"><i style="width:10px;height:10px;border-radius:50%;background:#1F9D55;display:block"></i>Green: charged</span>
+</div></div>
+<div><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#095A5C">MAGNETIC CHARGING</div><div style="font-size:15px;color:#1B242C">Easy and secure.</div></div>
+</div>
+</div>
+</section>
+
+
+<!-- OVERVIEW -->
+<section id="overview" style="max-width:1200px;margin:0 auto;padding:56px 24px"><img width="1312" height="1199" loading="lazy" src="overview.jpg" alt="SafeBand overview: personal safety reimagined, with the 8MP side camera, SOS button, LED indicator, magnetic charging contacts and key specifications" style="display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 8px 32px rgba(27,36,44,.12)"></section>
+
+<section id="range" style="background:#FFFFFF;border-top:1px solid #D8E2E6;border-bottom:1px solid #D8E2E6">
+<div style="max-width:1200px;margin:0 auto;padding:56px 24px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:620px">
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1">Made for everyone</h2>
+<p style="color:#3B4953;font-size:18px">Three fits, each in soft silicone. Same protection, sized and styled for the person wearing it.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 300px;min-width:0;background:#F3F7F8;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;gap:10px"><i style="width:56px;height:56px;border-radius:50%;border:9px solid #E9C4BE;display:block;box-sizing:border-box"></i><i style="width:56px;height:56px;border-radius:50%;border:9px solid #E7AEBE;display:block;box-sizing:border-box"></i><i style="width:56px;height:56px;border-radius:50%;border:9px solid #CDB9E3;display:block;box-sizing:border-box"></i></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700">Women</h3>
+<p style="color:#55636D;font-size:15px">Elegant and discreet. Slim, soft colours that look like jewellery, not a gadget.</p>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#F3F7F8;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;gap:10px"><i style="width:56px;height:56px;border-radius:50%;border:9px solid #1B1F22;display:block;box-sizing:border-box"></i><i style="width:56px;height:56px;border-radius:50%;border:9px solid #46505A;display:block;box-sizing:border-box"></i><i style="width:56px;height:56px;border-radius:50%;border:9px solid #5B6741;display:block;box-sizing:border-box"></i></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700">Men / Unisex</h3>
+<p style="color:#55636D;font-size:15px">Sleek and minimal. Dark, understated colours that suit any outfit.</p>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#F3F7F8;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;gap:10px"><i style="width:56px;height:56px;border-radius:50%;border:9px solid #A8DCC8;display:block;box-sizing:border-box"></i><i style="width:56px;height:56px;border-radius:50%;border:9px solid #B9CDF0;display:block;box-sizing:border-box"></i><i style="width:56px;height:56px;border-radius:50%;border:9px solid #F2B8C6;display:block;box-sizing:border-box"></i></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700">Kids / Teens</h3>
+<p style="color:#55636D;font-size:15px">Safe and comfortable. Bright colours, with parents in the loop through the app.</p>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 40px;padding-top:8px;border-top:1px solid #D8E2E6">
+<div style="flex:1 1 140px;padding-top:16px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:#0B6E70">8 mm</div><div style="color:#55636D;font-size:15px">Thin</div></div>
+<div style="flex:1 1 140px;padding-top:16px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:#0B6E70">Under 30 g</div><div style="color:#55636D;font-size:15px">Lightweight</div></div>
+<div style="flex:1 1 140px;padding-top:16px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:#0B6E70">Water resistant</div><div style="color:#55636D;font-size:15px">For everyday life</div></div>
+<div style="flex:1 1 140px;padding-top:16px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:#0B6E70">Soft silicone</div><div style="color:#55636D;font-size:15px">Comfortable all day</div></div>
+</div>
+</div>
+</section>
+
+
+<section id="how" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:36px">
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;text-align:center">How it works</h2>
+<ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:24px 16px">
+<li style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px"><span style="width:56px;height:56px;border-radius:50%;background:#0B6E70;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">1</span><b>You feel unsafe</b><span style="font-size:14px;color:#55636D">Anywhere, any time.</span></li>
+<li style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px"><span style="width:56px;height:56px;border-radius:50%;background:#0B6E70;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">2</span><b>Press SOS for 2 seconds</b><span style="font-size:14px;color:#55636D">The hold stops accidental alerts.</span></li>
+<li style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px"><span style="width:56px;height:56px;border-radius:50%;background:#0B6E70;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">3</span><b>Band takes 3 photos</b><span style="font-size:14px;color:#55636D">Saves the date and time, with your location from your phone.</span></li>
+<li style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px"><span style="width:56px;height:56px;border-radius:50%;background:#0B6E70;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">4</span><b>Sent to the SafeBand app</b><span style="font-size:14px;color:#55636D">Over Bluetooth to your phone.</span></li>
+<li style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px"><span style="width:56px;height:56px;border-radius:50%;background:#0B6E70;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">5</span><b>Alerts reach your people</b><span style="font-size:14px;color:#55636D">Family and friends, by WhatsApp or SMS.</span></li>
+<li style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px"><span style="width:56px;height:56px;border-radius:50%;background:#FFFFFF;color:#0B6E70;border:2px solid #0B6E70;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;box-sizing:border-box">6</span><b>Response team takes action</b><span style="font-size:14px;color:#55636D">Coming soon.</span></li>
+</ol>
+</section>
+
+
+<section id="app" style="background:#FFFFFF;border-top:1px solid #D8E2E6;border-bottom:1px solid #D8E2E6">
+<div style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1">An app that tells you the truth</h2>
+<p style="color:#3B4953;font-size:18px">The SafeBand app shows at a glance whether your band is ready, and says so loudly when it is not. No guessing before you need it.</p>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px">
+<li style="display:flex;gap:12px"><span style="color:#0B6E70;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></span><div><b>Band status first.</b> Connection, battery and last heartbeat, with a clear warning if the link drops.</div></li>
+<li style="display:flex;gap:12px"><span style="color:#0B6E70;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></span><div><b>A safety check you can trust.</b> Seven quick checks cover Bluetooth, location, notifications and contacts, each with a fix button.</div></li>
+<li style="display:flex;gap:12px"><span style="color:#0B6E70;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></span><div><b>See who was reached.</b> Every alert shows which contact received it, and by which channel.</div></li>
+<li style="display:flex;gap:12px"><span style="color:#0B6E70;flex:none;margin-top:1px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></span><div><b>More ways out.</b> A check-in timer that alerts your contacts if you do not tap "I'm safe", and a fake call to leave a situation.</div></li>
+</ul>
+<p style="font-size:14px;color:#55636D">SOS is sent only from the physical band, never from a button in the app, so it can't be sent by accident.</p>
+</div>
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-wrap:wrap;justify-content:center;gap:24px">
+<div style="width:250px;position:relative;border:8px solid #1B242C;border-radius:38px;overflow:hidden;background:#F3F7F8">
+<img width="780" height="1215" loading="lazy" src="app-home.png" alt="SafeBand app home screen: band ready, 92 percent battery, safety check" style="display:block;width:100%;height:auto">
+<div style="position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(to bottom,rgba(243,247,248,0),#F3F7F8)"></div>
+</div>
+<div style="width:250px;position:relative;border:8px solid #1B242C;border-radius:38px;overflow:hidden;background:#F3F7F8;margin-top:32px">
+<img width="780" height="1215" loading="lazy" src="app-disconnected.png" alt="SafeBand app home screen showing a band disconnected warning with a Reconnect button" style="display:block;width:100%;height:auto">
+<div style="position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(to bottom,rgba(243,247,248,0),#F3F7F8)"></div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:1 1 420px;min-width:0;background:#1B242C;color:#FFFFFF;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">ALERT #SB-20417</span>
+<span style="background:#FDE4E1;color:#B3261E;font-weight:700;font-size:13px;padding:5px 12px;border-radius:99px">Priority: HIGH</span>
+</div>
+<div style="font-size:14px;color:#A5B3BC;margin-top:-8px">SOS held for 2 seconds &middot; 27 Nov 2026, 14:32:08 &middot; Wearer: Thandi M.</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<div style="flex:1 1 200px;background:#232F37;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#A5B3BC">EVIDENCE</span>
+<div style="display:flex;gap:8px"><div style="flex:1;aspect-ratio:1;border-radius:8px;overflow:hidden;position:relative;background:#2E3C45"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" style="display:block" aria-hidden="true"><defs><linearGradient id="sbSkyS1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3E5566"/><stop offset="1" stop-color="#2A3A46"/></linearGradient></defs><rect width="100" height="100" fill="url(#sbSkyS1)"/><rect x="0" y="34" width="26" height="46" fill="#33434D"/><rect x="28" y="22" width="22" height="58" fill="#2A3841"/><rect x="52" y="40" width="20" height="40" fill="#3A4B56"/><rect x="74" y="28" width="26" height="52" fill="#2C3B45"/><g fill="#E8C872" opacity=".8"><rect x="5" y="42" width="4" height="4"/><rect x="14" y="52" width="4" height="4"/><rect x="33" y="30" width="4" height="4"/><rect x="40" y="44" width="4" height="4"/><rect x="80" y="38" width="4" height="4"/><rect x="90" y="52" width="4" height="4"/></g><rect y="80" width="100" height="20" fill="#1B242C"/><path d="M0 90H100" stroke="#5B6873" stroke-width="1.5" stroke-dasharray="8 6"/></svg><span style="position:absolute;left:0;right:0;bottom:0;background:rgba(27,36,44,.82);color:#FFFFFF;font-size:11px;font-weight:600;text-align:center;padding:2px 0;font-variant-numeric:tabular-nums">14:32:08</span></div><div style="flex:1;aspect-ratio:1;border-radius:8px;overflow:hidden;position:relative;background:#2E3C45"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" style="display:block" aria-hidden="true"><defs><linearGradient id="sbSkyS2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#44586A"/><stop offset="1" stop-color="#2D3D49"/></linearGradient></defs><rect width="100" height="100" fill="url(#sbSkyS2)"/><rect x="0" y="34" width="26" height="46" fill="#33434D"/><rect x="28" y="22" width="22" height="58" fill="#2A3841"/><rect x="52" y="40" width="20" height="40" fill="#3A4B56"/><rect x="74" y="28" width="26" height="52" fill="#2C3B45"/><g fill="#E8C872" opacity=".8"><rect x="5" y="42" width="4" height="4"/><rect x="14" y="52" width="4" height="4"/><rect x="33" y="30" width="4" height="4"/><rect x="40" y="44" width="4" height="4"/><rect x="80" y="38" width="4" height="4"/><rect x="90" y="52" width="4" height="4"/></g><rect y="80" width="100" height="20" fill="#1B242C"/><path d="M0 90H100" stroke="#5B6873" stroke-width="1.5" stroke-dasharray="8 6"/></svg><span style="position:absolute;left:0;right:0;bottom:0;background:rgba(27,36,44,.82);color:#FFFFFF;font-size:11px;font-weight:600;text-align:center;padding:2px 0;font-variant-numeric:tabular-nums">14:32:10</span></div><div style="flex:1;aspect-ratio:1;border-radius:8px;overflow:hidden;position:relative;background:#2E3C45"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" style="display:block" aria-hidden="true"><defs><linearGradient id="sbSkyS3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3A4F60"/><stop offset="1" stop-color="#27373F"/></linearGradient></defs><rect width="100" height="100" fill="url(#sbSkyS3)"/><rect x="0" y="34" width="26" height="46" fill="#33434D"/><rect x="28" y="22" width="22" height="58" fill="#2A3841"/><rect x="52" y="40" width="20" height="40" fill="#3A4B56"/><rect x="74" y="28" width="26" height="52" fill="#2C3B45"/><g fill="#E8C872" opacity=".8"><rect x="5" y="42" width="4" height="4"/><rect x="14" y="52" width="4" height="4"/><rect x="33" y="30" width="4" height="4"/><rect x="40" y="44" width="4" height="4"/><rect x="80" y="38" width="4" height="4"/><rect x="90" y="52" width="4" height="4"/></g><rect y="80" width="100" height="20" fill="#1B242C"/><path d="M0 90H100" stroke="#5B6873" stroke-width="1.5" stroke-dasharray="8 6"/></svg><span style="position:absolute;left:0;right:0;bottom:0;background:rgba(27,36,44,.82);color:#FFFFFF;font-size:11px;font-weight:600;text-align:center;padding:2px 0;font-variant-numeric:tabular-nums">14:32:12</span></div></div>
+<span style="font-size:14px;color:#A5B3BC">3 photos with date and time (sample images)</span>
+</div>
+<div style="flex:1 1 200px;background:#232F37;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#A5B3BC">LIVE LOCATION</span>
+<div style="aspect-ratio:2/1;border-radius:8px;overflow:hidden"><svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" style="display:block" role="img" aria-label="Example map with a pin at 14 Loop Street, Cape Town"><rect width="200" height="100" fill="#2E3C45"/><rect x="128" y="8" width="60" height="26" rx="4" fill="#27483F"/><g stroke="#41525D" stroke-width="7"><path d="M0 30H200"/><path d="M0 72H200"/><path d="M52 0V100"/><path d="M142 0V100"/></g><g stroke="#556A77" stroke-width="2.5"><path d="M0 30H200"/><path d="M0 72H200"/><path d="M52 0V100"/><path d="M142 0V100"/></g><path d="M8 78L40 74L52 52L52 30L98 30L98 51" fill="none" stroke="#3CC3C6" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/><g font-family="Inter,system-ui,sans-serif" font-size="6" fill="#A5B3BC"><text x="58" y="27">Loop St</text><text x="6" y="69">Strand St</text><text x="146" y="88">Long St</text></g><circle cx="98" cy="51" r="14" fill="#3CC3C6" opacity=".22"/><circle cx="98" cy="51" r="7" fill="#3CC3C6" stroke="#FFFFFF" stroke-width="2.5"/></svg></div>
+<span style="font-size:15px;color:#FFFFFF;font-weight:600">14 Loop Street, Cape Town CBD, 8001</span><span style="font-size:13px;color:#A5B3BC">-33.9227, 18.4210 &middot; accurate to 8 m &middot; updated 8 s ago</span>
+</div>
+</div>
+<div style="background:#232F37;border-radius:14px;padding:12px 14px;font-size:14px;color:#E9EFF2"><span style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#A5B3BC">ALERTED</span><br>Mom &middot; Sipho (brother) &middot; Campus Security</div>
+<div style="font-size:13px;color:#A5B3BC">Example alert with sample data. The address, photos and names are made up. Layout and details will change.</div>
+</div>
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<span style="align-self:flex-start;background:#DDF1F1;color:#095A5C;font-weight:700;font-size:13px;letter-spacing:.08em;padding:5px 12px;border-radius:99px">COMING SOON</span>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1">A response team that sees what you saw</h2>
+<p style="color:#3B4953;font-size:18px">For families, schools and security partners: one view with the photos, the time and where the wearer is, so help can act on facts instead of a panicked phone call.</p>
+</div>
+</section>
+
+
+<section style="max-width:1200px;margin:0 auto;padding:0 24px 72px">
+<div style="background:#DDF1F1;border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:700;color:#095A5C">Discreet and stylish</h3><p style="font-size:15px;color:#2C3A44">Looks like a fashion band. Works like a guardian.</p></div>
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:700;color:#095A5C">Evidence that matters</h3><p style="font-size:15px;color:#2C3A44">Captures real proof with photos, location and time.</p></div>
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:700;color:#095A5C">People you trust</h3><p style="font-size:15px;color:#2C3A44">Instant alerts to family and friends.</p></div>
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:6px"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:700;color:#095A5C">A platform that grows</h3><p style="font-size:15px;color:#2C3A44">Hardware, app and service, built to scale into a safety ecosystem.</p></div>
+</div>
+</section>
+
+
+<section id="waitlist" style="background:#0B6E70;color:#FFFFFF">
+<div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:32px 48px">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1">Be first to wear it</h2>
+<p style="font-size:18px;color:#E6F6F6">Join the waitlist for launch news and early access. Pricing will be announced before launch.</p>
+</div>
+<form id="waitlist-form" data-handled="1" novalidate style="flex:1 1 380px;min-width:0;display:flex;flex-wrap:wrap;gap:12px" action="#waitlist" method="post">
+<label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
+<input id="email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="Your email address" style="flex:1 1 240px;min-height:52px;border-radius:12px;border:0;padding:0 16px;font:inherit;font-size:16px;box-sizing:border-box">
+<div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<button type="submit" style="min-height:52px;padding:0 26px;border-radius:12px;border:0;background:#1B242C;color:#FFFFFF;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Join the waitlist</button>
+<p id="waitlist-status" role="status" aria-live="polite" style="flex:1 1 100%;font-size:15px;color:#FFFFFF;min-height:22px"></p>
+<p style="flex:1 1 100%;font-size:13px;color:#E6F6F6">We only use your email to send SafeBand launch news and early access. You can unsubscribe at any time.</p>
+</form>
+</div>
+</section>
+
+</main>
+
+
+<footer style="background:#1B242C;color:#E9EFF2">
+<div style="max-width:1200px;margin:0 auto;padding:48px 24px 28px;display:flex;flex-wrap:wrap;gap:32px 48px">
+<div style="flex:2 1 260px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:.04em;color:#FFFFFF">SAFEBAND</span>
+<span style="font-size:14px;color:#A5B3BC;max-width:320px">Protect what matters most. A personal safety band, app and service, designed in South Africa.</span>
+</div>
+<div style="flex:1 1 140px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:15px"><b style="color:#FFFFFF">Product</b><a href="#features" style="color:#A5B3BC">Features</a><a href="#how" style="color:#A5B3BC">How it works</a><a href="#app" style="color:#A5B3BC">App</a><a href="#range" style="color:#A5B3BC">Range</a></div>
+<div style="flex:1 1 140px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:15px"><b style="color:#FFFFFF">Company</b><a href="#top" style="color:#A5B3BC">About us</a><a href="#waitlist" style="color:#A5B3BC">Contact</a></div>
+<div style="flex:1 1 140px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:15px"><b style="color:#FFFFFF">Support</b><a href="#top" style="color:#A5B3BC">Help centre</a><a href="#top" style="color:#A5B3BC">Privacy policy</a><a href="#top" style="color:#A5B3BC">Terms of service</a></div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 24px 28px;font-size:13px;color:#A5B3BC;display:flex;flex-direction:column;gap:6px">
+<span>SafeBand is a personal safety aid and does not replace emergency services. In an emergency, call 112 or 10111.</span>
+<span>© 2026 SafeBand Technologies (Pty) Ltd. All rights reserved. Designed for safety. Built for life.</span>
+</div>
+</footer>
+
+</div>
+
+<script src="site-config.js"></script>
+<script src="site.js"></script>
+<script src="watchdog.js"></script>
+</body>
+</html>
